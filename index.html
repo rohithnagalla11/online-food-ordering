@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>GoodBite | Food Delivery</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#home"><span class="brand-mark">G</span> goodbite<span class="brand-dot">.</span></a>
+    <nav><a href="#menu">Menu</a><a href="#about">About</a></nav>
+    <a class="cart-link" href="#cart">Your order <span id="cart-count">0</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <p class="eyebrow">GOOD FOOD, RIGHT ON TIME</p>
+        <h1>Your next<br>favorite meal<span class="brand-dot">.</span></h1>
+        <p class="hero-text">Freshly made, packed with care, and delivered to your door.</p>
+        <a class="button primary" href="#menu">Explore the menu <span>→</span></a>
+        <div class="delivery-note">✦ Made fresh · Delivered happy</div>
+      </div>
+      <div class="hero-art" aria-label="Burger illustration">
+        <div class="art-circle"></div>
+        <div class="art-spark spark-one">✦</div>
+        <div class="art-spark spark-two">✧</div>
+        <div class="food-card"><span class="food-emoji">🍔</span></div>
+        <div class="floating-tag">Made with<br><strong>goodness</strong> 💛</div>
+      </div>
+    </section>
+
+    <section class="menu-section" id="menu">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">A LITTLE SOMETHING FOR EVERYONE</p>
+          <h2>Today’s menu</h2>
+        </div>
+        <span class="menu-hint">Pick your favorites</span>
+      </div>
+      <div id="status-message" class="status-message" role="status">Loading today’s menu…</div>
+      <div id="menu-grid" class="menu-grid" aria-live="polite"></div>
+    </section>
+
+    <section class="order-section" id="cart">
+      <div class="order-card">
+        <div class="order-copy">
+          <p class="eyebrow">READY WHEN YOU ARE</p>
+          <h2>Your order</h2>
+          <p id="cart-empty">Your basket is waiting for something tasty.</p>
+          <div id="cart-items" class="cart-items"></div>
+          <div class="total-row"><span>Total</span><strong id="cart-total">₹0.00</strong></div>
+        </div>
+
+        <form id="checkout-form" class="checkout-form">
+          <label for="customer-name">Your name</label>
+          <input id="customer-name" name="customer_name" required placeholder="e.g. Alex">
+
+          <label for="delivery-address">Delivery address</label>
+          <textarea id="delivery-address" name="address" required placeholder="Where should we bring it?"></textarea>
+
+          <button class="button primary full" type="submit">Place your order →</button>
+          <p id="checkout-message" class="checkout-message" role="status"></p>
+        </form>
+      </div>
+    </section>
+
+    <section class="about" id="about">
+      <span>🥬</span><p>Good ingredients. Good people. Really good food.</p><span>☀️</span>
+    </section>
+  </main>
+
+  <footer>
+    <a class="brand" href="#home"><span class="brand-mark">G</span> goodbite<span class="brand-dot">.</span></a>
+    <p>Made for the moments that matter.</p>
+    <small>© <span id="year"></span> GoodBite</small>
+  </footer>
+</body>
+</html>
